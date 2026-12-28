@@ -1,6 +1,6 @@
 .award-entry {
   display: grid;
-  grid-template-columns: 4rem minmax(0, 1fr) auto;
+  grid-template-columns: 4rem minmax(0, 1fr);
   gap: 0.35rem 1.2rem;
   align-items: start;
   padding-block: 0.65rem;
@@ -8,10 +8,6 @@
 .award-entry time {color: var(--academic-accent); font-weight: 600;}
 .award-entry .award-paper {font-style: italic; line-height: 1.45; margin: 0.45rem 0;}
 .award-entry a {text-underline-offset: 0.2em;}
-.award-entry .certificate {display:block; width: 10rem; border: 1px solid var(--academic-line); border-radius: 0.3rem; overflow: hidden;}
-.certificate img {display:block; width:100%; height:auto;}
-.certificate:hover, .certificate:focus-visible {outline: 2px solid var(--academic-accent); outline-offset: 3px;}
 @media (max-width: 650px) {
   .award-entry {grid-template-columns: 1fr;}
-  .award-entry .certificate {margin-top: 0.4rem;}
 }
